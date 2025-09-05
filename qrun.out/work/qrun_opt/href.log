@@ -1,0 +1,27 @@
+BEGIN 3:intf:fast__1:work
+    psel :  1:uvm_pkg_sv_unit:fast:work
+    pslvr :  1:uvm_pkg_sv_unit:fast:work
+    paddr :  1:uvm_pkg_sv_unit:fast:work
+    pen :  1:uvm_pkg_sv_unit:fast:work
+    pclk :  1:uvm_pkg_sv_unit:fast:work
+    pwdata :  1:uvm_pkg_sv_unit:fast:work
+    pstrb :  1:uvm_pkg_sv_unit:fast:work
+    pready :  1:uvm_pkg_sv_unit:fast:work
+    prdata :  1:uvm_pkg_sv_unit:fast:work
+    proct :  1:uvm_pkg_sv_unit:fast:work
+    pwrite :  1:uvm_pkg_sv_unit:fast:work
+END 
+BEGIN 3:intf:fast__2:work
+    pen :  1:top:fast:work
+    paddr :  1:top:fast:work
+    pwdata :  1:top:fast:work
+    prst :  1:top:fast:work
+    pclk :  1:top:fast:work
+    proct :  1:top:fast:work
+    prdata :  1:top:fast:work
+    pslvr :  1:top:fast:work
+    psel :  1:top:fast:work
+    pready :  1:top:fast:work
+    pwrite :  1:top:fast:work
+    pstrb :  1:top:fast:work
+END 

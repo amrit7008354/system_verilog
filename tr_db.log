@@ -1,0 +1,2 @@
+  CREATE_STREAM @0 {NAME:vir T:Transactions SCOPE:uvm_test_top.env.sqr_v STREAM:771}
+  CREATE_STREAM @0 {NAME:vir T:Transactions SCOPE:uvm_test_top.env.agt.sqr STREAM:780}
